@@ -17,16 +17,6 @@ jobs:
             target: qualcommax
             subtarget: ipq807x
             vermagic: "dbd7ac5945a1d38dbc7f22bedd674e40"
-          - tag: "25.12.5"
-            pkgarch: aarch64_cortex-a53
-            target: qualcommax
-            subtarget: ipq807x
-            vermagic: "dbd7ac5945a1d38dbc7f22bedd674e40"
-          - tag: "25.12.5"
-            pkgarch: aarch64_cortex-a53
-            target: qualcommax
-            subtarget: ipq807x
-            vermagic: "dbd7ac5945a1d38dbc7f22bedd674e40"
 
     steps:
       - uses: actions/checkout@v4
